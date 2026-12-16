@@ -1,0 +1,41 @@
+{
+  "peca": "A Praça em Três Atos",
+  "estreia": "2026-12-20",
+  "elenco": [
+    {
+      "nome": "Lia Prado",
+      "papel": "Narradora",
+      "confirmado": true
+    },
+    {
+      "nome": "Tomás Reis",
+      "papel": "Feirante",
+      "confirmado": true
+    }
+  ],
+  "cenas": [
+    {
+      "titulo": "Abertura",
+      "duracao_min": 12,
+      "elenco": [
+        "Lia Prado"
+      ],
+      "pronta": true
+    }
+  ],
+  "bastidores": [
+    {
+      "tarefa": "Iluminação",
+      "responsavel": "",
+      "feito": false
+    }
+  ],
+  "ensaios": [
+    {
+      "data": "2026-12-17",
+      "hora": "19:00",
+      "local": "Galpão",
+      "presentes": 2
+    }
+  ]
+}
