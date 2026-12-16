@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360">
+<rect width="720" height="360" fill="#0a0507"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">Teatro Comunitário — prontidão da montagem</text>
+<text x="36" y="124" font-family="sans-serif" font-size="18" fill="#fda4af">Cenas prontas</text>
+<rect x="220" y="100" width="420" height="34" rx="17" fill="#2a1218"/>
+<rect x="220" y="100" width="210" height="34" rx="17" fill="#e11d48"/>
+<text x="656" y="124" font-family="sans-serif" font-size="18" fill="#fff">50%</text>
+<text x="36" y="202" font-family="sans-serif" font-size="18" fill="#fda4af">Bastidores</text>
+<rect x="220" y="178" width="420" height="34" rx="17" fill="#2a1218"/>
+<rect x="220" y="178" width="168" height="34" rx="17" fill="#f59e0b"/>
+<text x="656" y="202" font-family="sans-serif" font-size="18" fill="#fff">40%</text>
+<text x="36" y="280" font-family="sans-serif" font-size="18" fill="#fda4af">Prontidão</text>
+<rect x="220" y="256" width="420" height="34" rx="17" fill="#2a1218"/>
+<rect x="220" y="256" width="222" height="34" rx="17" fill="#fb7185"/>
+<text x="656" y="280" font-family="sans-serif" font-size="18" fill="#fff">53%</text>
+</svg>
